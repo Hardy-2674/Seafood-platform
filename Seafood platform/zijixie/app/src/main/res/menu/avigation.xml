@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/home"
+        android:title="首页"
+        android:icon="@drawable/baseline_home_24"/>
+    <item android:id="@+id/car"
+        android:title="购物车"
+        android:icon="@drawable/baseline_add_shopping_cart_24"/>
+    <item android:id="@+id/order"
+        android:title="订单"
+        android:icon="@drawable/baseline_reorder_24"/>
+    <item android:id="@+id/sousuo"
+        android:title="校验码搜索"
+        android:icon="@drawable/sousuo"/>
+    <item android:id="@+id/mine"
+    android:title="我的"
+    android:icon="@drawable/baseline_supervisor_account_24"/>
+
+</menu>
